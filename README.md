@@ -56,6 +56,14 @@ startup/
 
 ---
 
+## Page sections
+
+Navigation, hero, platform strip, services, animated stats, four-step process, pricing, why choose us, testimonials, call to action, FAQ, contact form, footer, and floating WhatsApp and back-to-top buttons.
+
+> **Sample content:** the testimonials, client and transaction figures, experience claims, dashboard numbers, contact details and social links are placeholders. Replace them with real information before launch.
+
+---
+
 ## Run locally
 
 Requires Node 18+ (tested on Node 22/25).
